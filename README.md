@@ -329,3 +329,5 @@ NODE_ENV=development
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+> Based on [CodeMitra](https://github.com/mahi13singh2004/CodeMitra) by mahi13singh2004
